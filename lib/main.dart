@@ -1,5 +1,6 @@
 import 'package:demo_mobile_shop/di/injection.dart';
-import 'package:hive_ce/hive.dart';
+import 'package:demo_mobile_shop/presentation/core/App.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive_ce_flutter/hive_flutter.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -16,5 +17,9 @@ Future<void> main() async {
     cartBox: cartBox,
   );
 
-  runApp(const App());
+  runApp(
+    const ProviderScope(
+      child: App(),
+    ),
+  );
 }

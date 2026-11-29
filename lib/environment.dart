@@ -1,8 +1,6 @@
 import 'dart:io';
 
-import 'package:bloc/bloc.dart';
 import 'package:demo_mobile_shop/log.dart';
-import 'package:demo_mobile_shop/presentation/core/logging_bloc_observer.dart';
 import 'package:equatable/equatable.dart';
 import 'package:flutter/foundation.dart';
 
@@ -16,8 +14,6 @@ abstract class Enviroment {
   static const String url = 'https://fakestoreapi.com/';
 
   static Future<void> init() async {
-    Bloc.observer = LoggingBlocObserver(log);
-
     EquatableConfig.stringify = true;
   }
 
