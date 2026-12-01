@@ -39,10 +39,10 @@ guards (`/checkout` с пустой корзиной → `/cart`), переда�
 ## Архитектура
 
 Clean Architecture:
-lib/
-├── domain/ # entities, repository services, usecases
-├── data/ # core, datasources, repositories
-└── presentation/ # cart, checkout, core, details, widgets
+lib:
+- domain/ # entities, repository services, usecases
+- data/ # core, datasources, repositories
+- presentation/ # cart, checkout, core, details, widgets
 
 
 `domain` не знает о Flutter, Hive, HTTP. `data` импортирует domain, но не
